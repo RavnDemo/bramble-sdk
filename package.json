@@ -1,0 +1,11 @@
+{
+  "name": "bramble-sdk",
+  "version": "1.4.0",
+  "private": true,
+  "description": "Demo client for Bramble Market, a fictional shop. Intentionally vulnerable.",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./src/index.js",
+  "engines": { "node": ">=24" },
+  "scripts": { "test": "node --test" }
+}
